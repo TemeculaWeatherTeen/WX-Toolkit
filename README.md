@@ -10,3 +10,5 @@ in the style URL in `index.html`.
 
 Radar selections currently display a clearly labeled illustrative preview;
 live radar and forecast data sources are not connected yet.
+
+This project will eventually be moved to cloudflare’s hosting.
